@@ -12,3 +12,18 @@ jobs:
       run: echo "Hi this is my first Github workflow"
     - name: Checking OS Release for github hosted runner
       run: cat /etc/os-release
+    - name: Calling sleep
+      run: sleep 20
+      
+  jobs2:
+    name: JOB2
+    runs-on: ubuntu-latest
+    steps:
+    - name: Checking the hostname for runner
+      run: hostname
+    - name: Checking multiple command
+      run: |
+        echo "Hi from kulbhushan Mayer"
+        echo "Current time date"
+        sleep 20
+    
