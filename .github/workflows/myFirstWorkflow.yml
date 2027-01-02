@@ -38,7 +38,7 @@ jobs:
     - name: Job with Single Dependency
       run: sleep 10
     - name: Checking runner info
-      shell: pwdsh
+      shell: pwsh
       run: get-computerinfo
   job4:
     name: JOB4
