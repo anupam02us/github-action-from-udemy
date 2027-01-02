@@ -15,7 +15,7 @@ jobs:
     - name: Calling sleep
       run: sleep 20
       
-  jobs2:
+  job2:
     name: JOB2
     runs-on: ubuntu-latest
     steps:
